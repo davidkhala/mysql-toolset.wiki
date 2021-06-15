@@ -1,0 +1,1 @@
+[A HeatWave cluster supports up to 24 nodes.](https://dev.mysql.com/doc/heatwave/en/heatwave-introduction.html)
