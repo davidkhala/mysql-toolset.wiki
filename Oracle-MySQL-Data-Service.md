@@ -1,0 +1,1 @@
+- MDS endpoint cannot link to public ip? No VNIC
