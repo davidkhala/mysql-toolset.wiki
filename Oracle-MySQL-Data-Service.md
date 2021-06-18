@@ -2,4 +2,4 @@
     - https://einstein.oracle.com/apex/f?p=300000:Q:117303034888538::::QUESTION:direct-connection-from-on-premise-to-mysql-database-service-2781
     - For security reasons, it is not possible to assign a public IP directly to the MySQL endpoint, only private IPs.
     - Load Balancing service isn't designed to support MySQL protocol. 
-    - As an alternative, you can install **MySQL Router** in a Compute VM to redirect the traffic to MySQL endpoints.
+    - As an alternative, you can install **[MySQL Router](https://gist.github.com/alastori/005ebce5d05897419026e58b9ab0701b)** in a Compute VM to redirect the traffic to MySQL endpoints.
