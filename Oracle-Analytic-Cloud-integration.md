@@ -1,5 +1,5 @@
 ```
-CREATE user 'oacadmin'@'%' identified by 'Dk900415@';
+CREATE user 'oacadmin'@'%' identified by 'Welcome#123';
 Grant all privileges on `%`.* to oacadmin
 ```
 
