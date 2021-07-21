@@ -17,4 +17,10 @@ Grant all privileges on `%`.* to oacadmin
    - The located VCN of MySQL Data Service must enable `DNS Domain Name`, otherwise OAC `Private Access Channel` cannot configure valid `DNS Zones`
    - Wait 75 minutes
 1. Go into OAC [Analytics Home Page], Create Connection -> MySQL
-   - Can the host be IP?, there is not Internal FQDN for MySQL Heatwave 
+   - `Connection Name`: unique in OAC
+   - `Host`: Internal FQDN for MySQL DB System
+   - `Port`: 3306
+   - `Database Name`: the schema (which is not accurate, schema `sys` is also shown)
+   - `Username`: DB admin use is acceptable
+   - `Password`
+   
