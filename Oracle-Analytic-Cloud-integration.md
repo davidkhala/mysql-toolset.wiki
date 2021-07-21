@@ -2,7 +2,7 @@
 1. During provision, [Advanced Options] is required to specify more config in tab [Networking]
     - `Hostname` is a must to give this MDS instance an `Internal FQDN`, which is a must for OAC connection
 
-1. Create a dedicated user for OAC connection
+1. (optinonal) Create a dedicated user for OAC connection
 ```
 CREATE user 'oacadmin'@'%' identified by 'Welcome#123';
 Grant all privileges on `%`.* to oacadmin
