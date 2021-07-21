@@ -1,6 +1,7 @@
 ## Prerequisite for MySQL Data Service instance
 1. During provision, [Advanced Options] is required to specify more config in tab [Networking]
-  - `Hostname` is a must to give this MDS isntance a FQDN, which is a must for OAC connection
+  - `Hostname` is a must to give this MDS instance a FQDN, which is a must for OAC connection
+  - `Internal FQDN` will never be shown in Endpoint section
 1. Create a dedicated user for OAC connection
 ```
 CREATE user 'oacadmin'@'%' identified by 'Welcome#123';
