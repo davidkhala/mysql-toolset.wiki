@@ -6,6 +6,6 @@ Grant all privileges on `%`.* to oacadmin
   - Access Type == Public (no VCN subnet specified)
   - Feature Set == `Enterprise Analytics`
 1. Wait 30 minutes for OAC instance creation
-1. `Create Private Access Channel Link` -> `Configure Private Access Channel`
+1. Resources: `Private Access Channel` -> `Configure Private Access Channel`
    - `Self-Service Analytics` OAC instance does not have this section
    - The located VCN of MySQL Data Service must enable `DNS Domain Name`, otherwise OAC `Private Access Channel` cannot configure valid `DNS Zones`
