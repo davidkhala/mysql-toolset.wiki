@@ -1,7 +1,12 @@
+## Prerequisite for MySQL Data Service instance
+1. During provision, [Advanced Options] is required to specify more config in tab [Networking]
+  - `Hostname` is a must to give this MDS isntance a FQDN, which is a must for OAC connection
+1. Create a dedicated user for OAC connection
 ```
 CREATE user 'oacadmin'@'%' identified by 'Welcome#123';
 Grant all privileges on `%`.* to oacadmin
 ```
+## Prerequisite for OAC instance
 1. Create OAC instance of properties
   - Access Type == Public (no VCN subnet specified)
   - Feature Set == `Enterprise Analytics`
