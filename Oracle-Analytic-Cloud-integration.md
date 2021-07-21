@@ -9,4 +9,4 @@ Grant all privileges on `%`.* to oacadmin
 1. Resources: `Private Access Channel` -> `Configure Private Access Channel`
    - `Self-Service Analytics` OAC instance does not have this section
    - The located VCN of MySQL Data Service must enable `DNS Domain Name`, otherwise OAC `Private Access Channel` cannot configure valid `DNS Zones`
-   - Wait 30 minutes
+   - Wait 75 minutes
