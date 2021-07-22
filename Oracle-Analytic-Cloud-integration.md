@@ -11,7 +11,7 @@ Grant all privileges on `%`.* to oacadmin
 1. Create OAC instance of properties
   - Access Type == Public (no VCN subnet specified)
   - Feature Set == `Enterprise Analytics`
-  - ??Use x OCPU instead of `1 OCPU (non-production)`, some tables in `tpch` excceed the 125000 row size limit of 1 OCPU
+  - Use at least 2 OCPU instead of `1 OCPU (non-production)`, some tables in `tpch` excceed the 125000 row size limit of 1 OCPU
 1. Wait 11 minutes for OAC instance creation
 1. Resources: `Private Access Channel` -> [Configure Private Access Channel]
    - `Self-Service Analytics` OAC instance does not have this section
