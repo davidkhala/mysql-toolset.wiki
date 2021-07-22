@@ -21,7 +21,7 @@ Grant all privileges on `%`.* to oacadmin
    - `Connection Name`: unique in OAC
    - `Host`: Internal FQDN for MySQL DB System
    - `Port`: 3306
-   - `Database Name`: the schema (which is not accurate, schema `sys` is also shown)
+   - `Database Name`: the schema (after connection established, Data Set will not be limited to display this schema)
    - `Username`: reuse DB System admin user is acceptable
    - `Password`
    
