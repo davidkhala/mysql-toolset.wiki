@@ -22,6 +22,6 @@ Grant all privileges on `%`.* to oacadmin
    - `Host`: Internal FQDN for MySQL DB System
    - `Port`: 3306
    - `Database Name`: the schema (which is not accurate, schema `sys` is also shown)
-   - `Username`: DB admin use is acceptable
+   - `Username`: reuse DB System admin user is acceptable
    - `Password`
    
