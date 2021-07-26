@@ -8,5 +8,5 @@ https://downloads.mysql.com/docs/sakila-db.tar.gz
 ## Sample Order Lines
 
 ```
-util.importTable("https://objectstorage.ap-seoul-1.oraclecloud.com/n/cn9yc2hk0gzg/b/MySQL/o/order-lines%2Fexport.csv", {schema: "tpch_1024", table: "SampleOrderLinesLarge", dialect: "csv-unix", skipRows: 1, showProgress: true})
+curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/HeatWave/importTable-order-lines.js | mysqlsh -uri <user>@<domain>:3306 
 ```
