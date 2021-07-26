@@ -33,8 +33,21 @@ CREATE TABLE `SampleOrderLinesLarge` (
 ) ENGINE=InnoDB
 ```
 
-
+Import
 
 ```
 curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/HeatWave/importTable-order-lines.js | mysqlsh -uri <user>@<domain>:3306 
+```
+
+data optimizer
+
+[TBD]
+
+
+Switch to second engine
+```
+alter table SampleOrderLinesLarge secondary_engine RAPID;
+
+
+ALTER TABLE SampleOrderLinesLarge SECONDARY_LOAD;
 ```
