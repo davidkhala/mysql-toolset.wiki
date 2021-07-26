@@ -20,17 +20,17 @@ CREATE TABLE `SampleOrderLinesLarge` (
   `PRODUCT_SUB_CATEGORY` text,
   `PRODUCT_CONTAINER` text,
   `PRODUCT_NAME` text,
-  `PROFIT` double DEFAULT NULL,
-  `QUANTITY_ORDERED` int DEFAULT NULL,
-  `SALES` double DEFAULT NULL,
-  `DISCOUNT` double DEFAULT NULL,
-  `GROSS_UNIT_PRICE` double DEFAULT NULL,
-  `SHIPPING_COST` double DEFAULT NULL,
+  `PROFIT` double Not NULL,
+  `QUANTITY_ORDERED` int Not NULL,
+  `SALES` double Not NULL,
+  `DISCOUNT` double Not NULL,
+  `GROSS_UNIT_PRICE` double Not NULL,
+  `SHIPPING_COST` double Not NULL,
   `SHIP_MODE` text,
-  `SHIP_DATE` date DEFAULT NULL,
-  `ORDER_DATE` date DEFAULT NULL,
-  `MyUnknownColumn` text
-) ENGINE=InnoDB DEFAULT
+  `SHIP_DATE` date Not NULL,
+  `ORDER_DATE` datetime DEFAULT NULL
+  
+) ENGINE=InnoDB
 ```
 
 
