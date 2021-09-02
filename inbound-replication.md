@@ -2,4 +2,10 @@
 - Source must run with the same `lower_case_table_names` value as target DB System
 
 ### Source side Configuration
-- A replication user must be configured on the source server
+- A replication user must be configured on the source server, for example a user named `rpluser001` with the password `Rpl001#!`
+     ```
+     CREATE USER rpluser001@'%' IDENTIFIED BY 'Rpl001#!' REQUIRE SSL; ## 'REQUIRE SSL' requires the server to permit only encrypted connections
+     GRANT REPLICATION SLAVE on *.* to rpluser001@'%';
+     ```
+- The MySQL source server's `GTID_MODE` variable must be set to `ON`
+     `SET @@GLOBAL.GTID_MODE = ON;`
