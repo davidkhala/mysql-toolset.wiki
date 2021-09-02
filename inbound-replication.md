@@ -8,4 +8,7 @@
      GRANT REPLICATION SLAVE on *.* to rpluser001@'%';
      ```
 - The MySQL source server's `GTID_MODE` variable must be set to `ON`
-     `SET @@GLOBAL.GTID_MODE = ON;`
+     ```
+    SET @@GLOBAL.ENFORCE_GTID_CONSISTENCY = ON;
+    SET @@GLOBAL.GTID_MODE = ON;
+    ```
