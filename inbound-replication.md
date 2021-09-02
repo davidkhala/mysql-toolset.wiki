@@ -12,3 +12,4 @@
     SET @@GLOBAL.ENFORCE_GTID_CONSISTENCY = ON;
     SET @@GLOBAL.GTID_MODE = ON;
     ```
+- ??? `It is not possible to create a channel on a DB System with High Availability enabled.`
