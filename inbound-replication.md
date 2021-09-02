@@ -17,7 +17,7 @@
     SET @@GLOBAL.ENFORCE_GTID_CONSISTENCY = ON;
     SET @@GLOBAL.GTID_MODE = ON;
     ```
-
+    - TODO try this instead 'https://lefred.be/content/using-mysql-database-service-for-wordpress/'
 ### Target side Configuration
 - Create a replication channel on OCI Console
 - `It is not possible to create a channel on a DB System with High Availability enabled.`
