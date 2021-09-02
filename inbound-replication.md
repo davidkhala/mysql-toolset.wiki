@@ -16,5 +16,5 @@
 ### Target side Configuration
 - Create a replication channel on OCI Console
 - `It is not possible to create a channel on a DB System with High Availability enabled.`
-   - MDS HA as Source, Heatwave as Target. Supported
-   - Heatwave as Source, MDS HA as Target. Not supported
+   - MDS HA as Source, Heatwave as Target. :heavy_check_mark: Supported
+   - Heatwave as Source, MDS HA as Target. :x: Not supported
