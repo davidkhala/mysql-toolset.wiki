@@ -7,7 +7,7 @@
      CREATE USER rpluser001@'%' IDENTIFIED BY 'Rpl001#!' REQUIRE SSL; ## 'REQUIRE SSL' requires the server to permit only encrypted connections
      GRANT REPLICATION SLAVE on *.* to rpluser001@'%';
      ```
-- The MySQL source server's `GTID_MODE` variable must be set to `ON`
+- The MySQL source server's `GTID_MODE` variable must be set to `ON`. Find more in https://dev.mysql.com/doc/refman/8.0/en/replication-mode-change-online-enable-gtids.html
      ```
     SET @@GLOBAL.ENFORCE_GTID_CONSISTENCY = ON;
     SET @@GLOBAL.GTID_MODE = ON;
