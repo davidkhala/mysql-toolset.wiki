@@ -12,4 +12,9 @@
     SET @@GLOBAL.ENFORCE_GTID_CONSISTENCY = ON;
     SET @@GLOBAL.GTID_MODE = ON;
     ```
-- ??? `It is not possible to create a channel on a DB System with High Availability enabled.`
+- `It is not possible to create a channel on a DB System with High Availability enabled.`
+   - MDS HA as Source, Heatwave as Target. Supported
+   - Heatwave as Source, MDS HA as Target. Not supported
+
+### Target side Configuration
+- Create a replication channel on OCI Console
