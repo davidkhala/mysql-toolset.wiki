@@ -1,5 +1,10 @@
-## Prerequisite
-- Source must run with the same `lower_case_table_names` value as target DB System
+## Current limitations of MySQL Database Service Inbound Replication
+- Inbound Replication is not managed functionality. The user is reponsible for configuring and maintaining the channel
+- Only Row-based replication supported. Only GTID-based replication is supported.
+- Multi-source replication is not supported. Replication filters are not supported.
+- Changes to the mysql schema are not replicated and cause replication to stop.
+- Source must run with the same `lower_case_table_names` value as target DB System. 
+- The inbound applier runs under the privileges of the DB System's admin user. 
 
 ### Source side Configuration
 - A replication user must be configured on the source server, for example a user named `rpluser001` with the password `Rpl001#!`
