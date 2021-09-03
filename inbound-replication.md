@@ -28,5 +28,5 @@
 ## Trouble shoot
 - Q: after creating replication channel status coming as `need attention`. Error message discplayed as " The Channel is not receiving transactions due to errors (MY-2003, Fri Jul 02 10:23:48 GMT 2021). The connection may be in progress"
     - Confirm both in same VCN and properly configure security list. 
-    - login into MDS and run sql to view error stack: `show replica status;
+    - login into MDS and run sql to view error stack: `show replica status;`
     
