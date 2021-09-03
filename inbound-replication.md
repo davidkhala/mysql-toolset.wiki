@@ -1,4 +1,4 @@
-## Current limitations of MySQL Database Service Inbound Replication
+## Current limitations of MySQL Database Service
 - Inbound Replication is not managed functionality. The user is reponsible for configuring and maintaining the channel
 - Only Row-based replication supported. Only GTID-based replication is supported.
 - Multi-source replication is not supported. Replication filters are not supported.
@@ -24,3 +24,6 @@
 - `It is not possible to create a channel on a DB System with High Availability enabled.`
    - MDS HA as Source, Heatwave as Target. :heavy_check_mark: Supported
    - Heatwave as Source, MDS HA as Target. :x: Not supported
+
+## Trouble shoot
+- Q: after creating replication channel status coming as `need attention`. Error message discplayed as " The Channel is not receiving transactions due to errors (MY-2003, Fri Jul 02 10:23:48 GMT 2021). The connection may be in progress"
