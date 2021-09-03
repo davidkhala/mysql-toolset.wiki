@@ -29,4 +29,4 @@
 - Q: after creating replication channel status coming as `need attention`. Error message discplayed as " The Channel is not receiving transactions due to errors (MY-2003, Fri Jul 02 10:23:48 GMT 2021). The connection may be in progress"
     - Confirm both in same VCN and properly configure security list. 
     - login into MDS and run sql to view error stack: `show replica status;`
-    
+- Q: Got fatal error 1236 from master when reading data from binary log: 'Cannot replicate because the master purged required binary logs. Replicate the missing transactions from elsewhere, or provision a new slave from backup. Consider increasing the master's binary log expiration period. The GTID set sent by the slave is ''
