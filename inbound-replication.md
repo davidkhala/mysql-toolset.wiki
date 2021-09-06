@@ -30,3 +30,10 @@
     - Confirm both in same VCN and properly configure security list. 
     - login into MDS and run sql to view error stack: `show replica status;`
 - Q: Got fatal error 1236 from master when reading data from binary log: 'Cannot replicate because the master purged required binary logs. Replicate the missing transactions from elsewhere, or provision a new slave from backup. Consider increasing the master's binary log expiration period. The GTID set sent by the slave is ''
+
+- `select * from performance_schema.replication_connection_status` 
+    - shows the current status of the I/O thread that handles the replica's connection to the source
+    - run on Source
+- `select * from performance_schema.replication_applier_status_by_worker`
+    - shows details of the transactions handled by applier threads on a replica
+    - run on Target
