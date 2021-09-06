@@ -37,3 +37,4 @@
 - `select * from performance_schema.replication_applier_status_by_worker`
     - shows details of the transactions handled by applier threads on a replica
     - run on Target
+- Other [TroubleShoot](https://docs.oracle.com/en-us/iaas/mysql-database/doc/troubleshooting.html#MYAAS-GUID-A681C832-E480-41BD-B51F-5818045C35C5)
