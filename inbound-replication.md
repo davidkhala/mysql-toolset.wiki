@@ -1,4 +1,4 @@
-## Current limitations of MySQL Database Service
+## Current limitations
 - Inbound Replication is not managed functionality. The user is reponsible for configuring and maintaining the channel
 - Only Row-based replication supported. Only GTID-based replication is supported.
 - Multi-source replication is not supported. Replication filters are not supported.
