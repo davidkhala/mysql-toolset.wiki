@@ -1,2 +1,2 @@
-
+- supports secondary indexes on virtual columns
 - the primary key determines the physical layout of rows in the data file
