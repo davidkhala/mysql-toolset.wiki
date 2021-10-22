@@ -15,3 +15,6 @@ Create a policy in the root compartment with the following statements:
 1. Configure Hardware
   - MySQL.HeatWave.VM.Standard.E3 is (16 core, 512GB) the only option for now
   - Configure Data Storage size, default is 1024 GB
+## Limit
+- general query log is not available
+- MySQL Enterprise Audit is not on roadmap
