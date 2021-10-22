@@ -13,4 +13,8 @@
     ```
     ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';
     ```
-
+-  Flush Oracle Linux Firewall
+    ```
+    sudo firewall-cmd --permanent --add-port=3306/tcp
+    sudo firewall-cmd --reload
+    ```
