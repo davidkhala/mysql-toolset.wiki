@@ -10,7 +10,7 @@ Definition
 ```
 create schema if not exists order_lines;
 use order_lines;
-CREATE TABLE IF NOT EXISTS `order_lines.SampleOrderLinesLarge` (
+CREATE TABLE IF NOT EXISTS order_lines.SampleOrderLinesLarge (
   `ORDER_LINE_ID` varchar(4) NOT NULL,
   `ORDER_ID` varchar(5) NOT NULL,
   `ORDER_PRIORITY` text,
@@ -32,7 +32,7 @@ CREATE TABLE IF NOT EXISTS `order_lines.SampleOrderLinesLarge` (
   `SHIP_DATE` date NOT NULL,
   `ORDER_DATE` datetime DEFAULT NULL,
   PRIMARY KEY (`ORDER_LINE_ID`)
-) ENGINE=InnoDB
+) ENGINE=InnoDB;
 ```
 
 Import
