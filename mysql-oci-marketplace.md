@@ -4,5 +4,3 @@
     ```
     curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/mysql.sh | bash -s showInitRootPassword
     ```
-- setup password in one line
-   -  `mysql -uroot -p $(curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/mysql.sh | bash -s showInitRootPassword)`
