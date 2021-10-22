@@ -8,7 +8,9 @@ https://downloads.mysql.com/docs/sakila-db.tar.gz
 ## Sample Order Lines
 Definition
 ```
-CREATE TABLE `SampleOrderLinesLarge` (
+create schema if not exists order_lines;
+
+CREATE TABLE IF NOT EXISTS `order_lines.SampleOrderLinesLarge` (
   `ORDER_LINE_ID` varchar(4) NOT NULL,
   `ORDER_ID` varchar(5) NOT NULL,
   `ORDER_PRIORITY` text,
