@@ -38,7 +38,7 @@ CREATE TABLE IF NOT EXISTS `order_lines.SampleOrderLinesLarge` (
 Import
 
 ```
-curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/HeatWave/importTable-order-lines.js | mysqlsh -uri <user>@<domain>:3306 
+curl https://raw.githubusercontent.com/davidkhala/mysql-toolset/main/HeatWave/importTable-order-lines.js | mysqlsh --uri <user>@<domain>:3306 
 ```
 
 data optimizer
