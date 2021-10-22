@@ -13,8 +13,21 @@
     ```
     ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';
     ```
--  Flush Oracle Linux Firewall
-    ```
-    sudo firewall-cmd --permanent --add-port=3306/tcp
-    sudo firewall-cmd --reload
-    ```
+- Now you might need to access the instance from outside, but no default user is created for it, since
+```
+mysql> select Host, User from mysql.user;
++-----------+------------------+
+| Host      | User             |
++-----------+------------------+
+| localhost | mysql.infoschema |
+| localhost | mysql.session    |
+| localhost | mysql.sys        |
+| localhost | root             |
++-----------+------------------+
+```
+- create a new user `root` with remote origin access right
+   
+```
+CREATE USER 'root'@'%' IDENTIFIED BY 'MyNewPass4!';
+GRANT ALL PRIVILEGES ON *.* TO 'root'@'%'; -- THIS IS RISKY!
+```
