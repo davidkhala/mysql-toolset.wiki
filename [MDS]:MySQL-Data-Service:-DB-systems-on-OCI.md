@@ -5,7 +5,7 @@ MDS public endpoint
 - As an alternative, you can install **[MySQL Router](https://gist.github.com/alastori/005ebce5d05897419026e58b9ab0701b)** in a Compute VM to redirect the traffic to MySQL endpoints.
 
 # Features
-[APEX 22.1, ORDS and the MySQL Database Service](https://asktom.oracle.com/pls/apex/asktom.search?oh=18245)
+[APEX 22.1+ allows APEX componentsto visualize data directly from the MySQL database](https://asktom.oracle.com/pls/apex/asktom.search?oh=18245)
 
 
 
