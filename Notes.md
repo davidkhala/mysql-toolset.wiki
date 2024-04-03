@@ -4,3 +4,7 @@
 - MySQL sessions are not multiplexing - they cannot execute multiple commands at the same time. If you need to execute multiple commands with MySQL at the same time, you need multiple sessions
 - So, any execution scheduling system must strictly serialize its own access to that session, if it stick to reuse same session.
 ## Q: mysqld.service vs mysql.service
+
+## `mysqladmin` not found
+`mysqladmin` is included in package `mysql-tools-community`.
+- It is also prebuilt in mysql docker image.
