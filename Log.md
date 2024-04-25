@@ -15,8 +15,7 @@ BINLOG有三种记录格式
 
 BINLOG写入有以下几种事务日志策略：
 - `sync_binlog=0`: 每次提交事务binlog不会马上写入磁盘，而是先写到page cache，有丢失日志的风险。
-- `sync_binlog=1`: 每次提交都会执行fsync将binlog写入到磁盘。
-- `sync_binlog>1`: 每次提交事务先写到page cache，只有等到积累了N个事务之后才fsync写入到磁盘，有丢失N个事务日志的风险。
+- `sync_binlog=N`: 每次提交事务先写到page cache，只有等到积累了N个事务之后才fsync写入到磁盘，有丢失N-1个事务日志的风险。
 # REDO Log
 REDO日志属于InnoDB层的日志，用来支持InnoDB的事务特性。
 
