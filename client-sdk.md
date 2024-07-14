@@ -5,3 +5,4 @@ Client programs refer to C API header files at compile time and link to a C API 
 
 ## install
 To obtain the C API header and library files, install a **MySQL Server distribution.**
+- It is not bundled in Mysql **Client Only** pack (workbench, shell, router)
