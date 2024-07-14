@@ -3,6 +3,8 @@
 - Support: Rust
 Client programs refer to C API header files at compile time and link to a C API library file, libmysqlclient, at link time.
 
-## install
-To obtain the C API header and library files, install a **MySQL Server distribution.**
+## windows install
+1. install a **MySQL Server distribution.**
 - It is not bundled in Mysql **Client Only** pack (workbench, shell, router)
+
+setx MYSQLCLIENT_LIB_DIR "C:\Program Files\MySQL\MySQL Connector C 6.1\lib\vs14"
