@@ -7,4 +7,4 @@ Client programs refer to C API header files at compile time and link to a C API 
 1. install a **MySQL Server distribution.**
 - It is not bundled in Mysql **Client Only** pack (workbench, shell, router)
 
-setx MYSQLCLIENT_LIB_DIR "C:\Program Files\MySQL\MySQL Connector C 6.1\lib\vs14"
+2. `setx MYSQLCLIENT_LIB_DIR "C:\Program Files\MySQL\MySQL Server 8.0\lib"`
