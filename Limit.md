@@ -12,3 +12,5 @@ When `ALTER TABLE` upon big table, it will introduce lock on table or performanc
   - streaming load data to ghost table
   - CDC upcoming change
   - redirect to ghost table (traffic steering of table renaming)
+- Solution boxes
+  - https://github.com/github/gh-ost
